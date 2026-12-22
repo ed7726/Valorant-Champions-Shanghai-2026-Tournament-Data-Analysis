@@ -1,0 +1,750 @@
+[
+    {
+        "id": "3006356",
+        "startTimeScheduled": "2026-09-24T09:00:00Z",
+        "tournament": {
+            "id": "830903",
+            "name": "Champions - Champions Shanghai (Groups: Group C)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "83",
+                    "name": "Team Liquid"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "917",
+                    "name": "Paper Rex"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006357",
+        "startTimeScheduled": "2026-09-24T12:15:00Z",
+        "tournament": {
+            "id": "830903",
+            "name": "Champions - Champions Shanghai (Groups: Group C)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "53318",
+                    "name": "TYLOO GAMING"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "96",
+                    "name": "G2 Esports"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006358",
+        "startTimeScheduled": "2026-09-25T09:00:00Z",
+        "tournament": {
+            "id": "830904",
+            "name": "Champions - Champions Shanghai (Groups: Group D)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "46103",
+                    "name": "Nongshim RedForce"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "97",
+                    "name": "NRG"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006359",
+        "startTimeScheduled": "2026-09-25T11:25:00Z",
+        "tournament": {
+            "id": "830904",
+            "name": "Champions - Champions Shanghai (Groups: Group D)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "3554",
+                    "name": "Karmine Corp"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "54395",
+                    "name": "Xi Lai Gaming"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006360",
+        "startTimeScheduled": "2026-09-26T09:00:00Z",
+        "tournament": {
+            "id": "830905",
+            "name": "Champions - Champions Shanghai (Groups: Group B)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "3759",
+                    "name": "GLOBAL ESPORTS"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "90",
+                    "name": "Team Vitality"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006361",
+        "startTimeScheduled": "2026-09-26T12:15:00Z",
+        "tournament": {
+            "id": "830905",
+            "name": "Champions - Champions Shanghai (Groups: Group B)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "3412",
+                    "name": "LOUD"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "359",
+                    "name": "EDward Gaming"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006362",
+        "startTimeScheduled": "2026-09-27T09:00:00Z",
+        "tournament": {
+            "id": "830906",
+            "name": "Champions - Champions Shanghai (Groups: Group A)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "337",
+                    "name": "100 Thieves"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "335",
+                    "name": "T1"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006363",
+        "startTimeScheduled": "2026-09-27T11:25:00Z",
+        "tournament": {
+            "id": "830906",
+            "name": "Champions - Champions Shanghai (Groups: Group A)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "53320",
+                    "name": "JD GAMING"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "4245",
+                    "name": "FUT Esports"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006364",
+        "startTimeScheduled": "2026-09-29T09:00:00Z",
+        "tournament": {
+            "id": "830903",
+            "name": "Champions - Champions Shanghai (Groups: Group C)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "917",
+                    "name": "Paper Rex"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "96",
+                    "name": "G2 Esports"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006365",
+        "startTimeScheduled": "2026-09-29T12:30:00Z",
+        "tournament": {
+            "id": "830904",
+            "name": "Champions - Champions Shanghai (Groups: Group D)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "97",
+                    "name": "NRG"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "3554",
+                    "name": "Karmine Corp"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006366",
+        "startTimeScheduled": "2026-09-30T12:00:00Z",
+        "tournament": {
+            "id": "830906",
+            "name": "Champions - Champions Shanghai (Groups: Group A)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "4245",
+                    "name": "FUT Esports"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "337",
+                    "name": "100 Thieves"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006367",
+        "startTimeScheduled": "2026-09-30T09:00:00Z",
+        "tournament": {
+            "id": "830905",
+            "name": "Champions - Champions Shanghai (Groups: Group B)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "3412",
+                    "name": "LOUD"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "90",
+                    "name": "Team Vitality"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006368",
+        "startTimeScheduled": "2026-10-01T09:00:00Z",
+        "tournament": {
+            "id": "830903",
+            "name": "Champions - Champions Shanghai (Groups: Group C)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "83",
+                    "name": "Team Liquid"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "53318",
+                    "name": "TYLOO GAMING"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006369",
+        "startTimeScheduled": "2026-10-01T12:00:00Z",
+        "tournament": {
+            "id": "830904",
+            "name": "Champions - Champions Shanghai (Groups: Group D)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "46103",
+                    "name": "Nongshim RedForce"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "54395",
+                    "name": "Xi Lai Gaming"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006370",
+        "startTimeScheduled": "2026-10-02T11:05:00Z",
+        "tournament": {
+            "id": "830906",
+            "name": "Champions - Champions Shanghai (Groups: Group A)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "53320",
+                    "name": "JD GAMING"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "335",
+                    "name": "T1"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006371",
+        "startTimeScheduled": "2026-10-02T09:00:00Z",
+        "tournament": {
+            "id": "830905",
+            "name": "Champions - Champions Shanghai (Groups: Group B)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "359",
+                    "name": "EDward Gaming"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "3759",
+                    "name": "GLOBAL ESPORTS"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006372",
+        "startTimeScheduled": "2026-10-03T09:00:00Z",
+        "tournament": {
+            "id": "830903",
+            "name": "Champions - Champions Shanghai (Groups: Group C)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "83",
+                    "name": "Team Liquid"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "96",
+                    "name": "G2 Esports"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006373",
+        "startTimeScheduled": "2026-10-03T11:20:00Z",
+        "tournament": {
+            "id": "830904",
+            "name": "Champions - Champions Shanghai (Groups: Group D)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "46103",
+                    "name": "Nongshim RedForce"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "3554",
+                    "name": "Karmine Corp"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006374",
+        "startTimeScheduled": "2026-10-04T11:20:00Z",
+        "tournament": {
+            "id": "830906",
+            "name": "Champions - Champions Shanghai (Groups: Group A)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "335",
+                    "name": "T1"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "4245",
+                    "name": "FUT Esports"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006375",
+        "startTimeScheduled": "2026-10-04T09:00:00Z",
+        "tournament": {
+            "id": "830905",
+            "name": "Champions - Champions Shanghai (Groups: Group B)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "3759",
+                    "name": "GLOBAL ESPORTS"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "3412",
+                    "name": "LOUD"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006376",
+        "startTimeScheduled": "2026-10-08T09:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "337",
+                    "name": "100 Thieves"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "96",
+                    "name": "G2 Esports"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006377",
+        "startTimeScheduled": "2026-10-08T11:10:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "90",
+                    "name": "Team Vitality"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "46103",
+                    "name": "Nongshim RedForce"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006378",
+        "startTimeScheduled": "2026-10-07T09:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "97",
+                    "name": "NRG"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "335",
+                    "name": "T1"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006379",
+        "startTimeScheduled": "2026-10-07T11:30:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "917",
+                    "name": "Paper Rex"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "3412",
+                    "name": "LOUD"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006380",
+        "startTimeScheduled": "2026-10-09T12:10:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "46103",
+                    "name": "Nongshim RedForce"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "337",
+                    "name": "100 Thieves"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006381",
+        "startTimeScheduled": "2026-10-09T09:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "917",
+                    "name": "Paper Rex"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "335",
+                    "name": "T1"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006382",
+        "startTimeScheduled": "2026-10-10T12:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "90",
+                    "name": "Team Vitality"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "96",
+                    "name": "G2 Esports"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006383",
+        "startTimeScheduled": "2026-10-10T09:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "3412",
+                    "name": "LOUD"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "97",
+                    "name": "NRG"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006384",
+        "startTimeScheduled": "2026-10-11T11:05:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "335",
+                    "name": "T1"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "96",
+                    "name": "G2 Esports"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006385",
+        "startTimeScheduled": "2026-10-11T09:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "337",
+                    "name": "100 Thieves"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "97",
+                    "name": "NRG"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006386",
+        "startTimeScheduled": "2026-10-16T06:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "3412",
+                    "name": "LOUD"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "90",
+                    "name": "Team Vitality"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006387",
+        "startTimeScheduled": "2026-10-16T10:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "96",
+                    "name": "G2 Esports"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "337",
+                    "name": "100 Thieves"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006388",
+        "startTimeScheduled": "2026-10-17T07:00:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "337",
+                    "name": "100 Thieves"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "90",
+                    "name": "Team Vitality"
+                }
+            }
+        ]
+    },
+    {
+        "id": "3006389",
+        "startTimeScheduled": "2026-10-18T06:50:00Z",
+        "tournament": {
+            "id": "830908",
+            "name": "Champions - Champions Shanghai (Playoffs: Playoffs)"
+        },
+        "teams": [
+            {
+                "baseInfo": {
+                    "id": "90",
+                    "name": "Team Vitality"
+                }
+            },
+            {
+                "baseInfo": {
+                    "id": "3412",
+                    "name": "LOUD"
+                }
+            }
+        ]
+    }
+]

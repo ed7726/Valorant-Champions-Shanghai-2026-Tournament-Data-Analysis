@@ -1,0 +1,441 @@
+﻿player,team,map,maps_played,matches_played,rounds_played,kills,deaths,kd_ratio,kills_per_round,average_kills_per_map
+JAWGEMO,G2 Esports,abyss,4,4,85,68,63,1.08,0.8,17.0
+valyn,G2 Esports,abyss,4,4,85,65,58,1.12,0.765,16.25
+trent,G2 Esports,abyss,4,4,85,61,52,1.17,0.718,15.25
+BABYBAY,G2 Esports,abyss,4,4,85,60,56,1.07,0.706,15.0
+leaf,G2 Esports,abyss,4,4,85,52,58,0.9,0.612,13.0
+Jamppi,Team Vitality,abyss,3,3,64,45,50,0.9,0.703,15.0
+Derke,Team Vitality,abyss,3,3,64,42,50,0.84,0.656,14.0
+Chronicle,Team Vitality,abyss,3,3,64,40,48,0.83,0.625,13.33
+PROFEK,Team Vitality,abyss,3,3,64,40,44,0.91,0.625,13.33
+Sayonara,Team Vitality,abyss,3,3,64,38,41,0.93,0.594,12.67
+Meteor,T1,abyss,2,2,39,29,27,1.07,0.744,14.5
+iZu,T1,abyss,2,2,39,28,26,1.08,0.718,14.0
+BuZz,T1,abyss,2,2,39,28,30,0.93,0.718,14.0
+N4RRATE,Karmine Corp,abyss,1,1,19,25,7,3.57,1.316,25.0
+Munchkin,T1,abyss,2,2,39,24,27,0.89,0.615,12.0
+xavi8k,GLOBAL ESPORTS,abyss,1,1,23,21,16,1.31,0.913,21.0
+trexx,Team Liquid,abyss,1,1,20,20,17,1.18,1.0,20.0
+UdoTan,GLOBAL ESPORTS,abyss,1,1,23,18,18,1.0,0.783,18.0
+zhe,JD GAMING,abyss,1,1,16,17,8,2.12,1.062,17.0
+Ivy,NONGSHIM REDFORCE,abyss,1,1,17,17,9,1.89,1.0,17.0
+autumn,GLOBAL ESPORTS,abyss,1,1,23,16,17,0.94,0.696,16.0
+Xross,NONGSHIM REDFORCE,abyss,1,1,17,16,4,4.0,0.941,16.0
+stax,T1,abyss,2,2,39,15,28,0.54,0.385,7.5
+avez,Karmine Corp,abyss,1,1,19,14,10,1.4,0.737,14.0
+nAts,Team Liquid,abyss,1,1,20,14,17,0.82,0.7,14.0
+Vora,100 Thieves,abyss,1,1,18,14,14,1.0,0.778,14.0
+Lysoar,Xi Lai Gaming,abyss,1,1,19,13,15,0.87,0.684,13.0
+BerLIN,JD GAMING,abyss,1,1,16,13,7,1.86,0.812,13.0
+kamo,Team Liquid,abyss,1,1,20,13,16,0.81,0.65,13.0
+Kicks,Team Liquid,abyss,1,1,20,13,18,0.72,0.65,13.0
+SUYGETSU,Karmine Corp,abyss,1,1,19,12,10,1.2,0.632,12.0
+LewN,Karmine Corp,abyss,1,1,19,12,13,0.92,0.632,12.0
+Kr1stal,GLOBAL ESPORTS,abyss,1,1,23,12,16,0.75,0.522,12.0
+Cryo,100 Thieves,abyss,1,1,18,12,13,0.92,0.667,12.0
+Timotino,100 Thieves,abyss,1,1,18,12,16,0.75,0.667,12.0
+Dambi,NONGSHIM REDFORCE,abyss,1,1,17,12,12,1.0,0.706,12.0
+PatMen,GLOBAL ESPORTS,abyss,1,1,23,11,17,0.65,0.478,11.0
+Yuicaw,JD GAMING,abyss,1,1,16,11,9,1.22,0.688,11.0
+Asuna,100 Thieves,abyss,1,1,18,11,16,0.69,0.611,11.0
+Francis,NONGSHIM REDFORCE,abyss,1,1,17,11,8,1.38,0.647,11.0
+happywei,Xi Lai Gaming,abyss,1,1,19,10,16,0.62,0.526,10.0
+dos9,Karmine Corp,abyss,1,1,19,9,8,1.12,0.474,9.0
+crownfisher,JD GAMING,abyss,1,1,16,8,8,1.0,0.5,8.0
+jkuro,JD GAMING,abyss,1,1,16,8,10,0.8,0.5,8.0
+WsLeo,Xi Lai Gaming,abyss,1,1,19,7,15,0.47,0.368,7.0
+NoMan,Xi Lai Gaming,abyss,1,1,19,7,15,0.47,0.368,7.0
+GSR,Team Liquid,abyss,1,1,20,7,17,0.41,0.35,7.0
+Rb,NONGSHIM REDFORCE,abyss,1,1,17,7,6,1.17,0.412,7.0
+Rarga,Xi Lai Gaming,abyss,1,1,19,6,16,0.38,0.316,6.0
+bang,100 Thieves,abyss,1,1,18,6,15,0.4,0.333,6.0
+Cryo,100 Thieves,ascent,5,5,105,99,62,1.6,0.943,19.8
+Asuna,100 Thieves,ascent,5,5,105,86,70,1.23,0.819,17.2
+Timotino,100 Thieves,ascent,5,5,105,81,73,1.11,0.771,16.2
+bang,100 Thieves,ascent,5,5,105,76,65,1.17,0.724,15.2
+iZu,T1,ascent,4,4,83,67,55,1.22,0.807,16.75
+Jamppi,Team Vitality,ascent,3,3,64,60,42,1.43,0.938,20.0
+Meteor,T1,ascent,4,4,83,58,67,0.87,0.699,14.5
+Vora,100 Thieves,ascent,5,5,105,56,69,0.81,0.533,11.2
+PROFEK,Team Vitality,ascent,3,3,64,55,39,1.41,0.859,18.33
+leaf,G2 Esports,ascent,3,3,66,55,47,1.17,0.833,18.33
+BABYBAY,G2 Esports,ascent,3,3,66,55,46,1.2,0.833,18.33
+BuZz,T1,ascent,4,4,83,54,73,0.74,0.651,13.5
+trent,G2 Esports,ascent,3,3,66,52,41,1.27,0.788,17.33
+Munchkin,T1,ascent,4,4,83,49,61,0.8,0.59,12.25
+something,Paper Rex,ascent,2,2,36,44,28,1.57,1.222,22.0
+Chronicle,Team Vitality,ascent,3,3,64,44,38,1.16,0.688,14.67
+Sayonara,Team Vitality,ascent,3,3,64,44,39,1.13,0.688,14.67
+Derke,Team Vitality,ascent,3,3,64,42,51,0.82,0.656,14.0
+stax,T1,ascent,4,4,83,42,59,0.71,0.506,10.5
+valyn,G2 Esports,ascent,3,3,66,42,42,1.0,0.636,14.0
+s0pp,FUT Esports,ascent,2,2,37,34,28,1.21,0.919,17.0
+KROSTALY,FUT Esports,ascent,2,2,37,34,19,1.79,0.919,17.0
+JAWGEMO,G2 Esports,ascent,3,3,66,34,59,0.58,0.515,11.33
+sociablEE,FUT Esports,ascent,2,2,37,33,19,1.74,0.892,16.5
+invy,Paper Rex,ascent,2,2,36,31,16,1.94,0.861,15.5
+f0rsakeN,Paper Rex,ascent,2,2,36,29,22,1.32,0.806,14.5
+Jinggg,Paper Rex,ascent,2,2,36,26,22,1.18,0.722,13.0
+PatMen,GLOBAL ESPORTS,ascent,1,1,22,25,15,1.67,1.136,25.0
+xeus,FUT Esports,ascent,2,2,37,24,22,1.09,0.649,12.0
+yetujey,FUT Esports,ascent,2,2,37,22,20,1.1,0.595,11.0
+d4v41,Paper Rex,ascent,2,2,36,19,23,0.83,0.528,9.5
+SUYGETSU,Karmine Corp,ascent,1,1,20,19,9,2.11,0.95,19.0
+luk xo,LOUD,ascent,1,1,20,19,15,1.27,0.95,19.0
+Kr1stal,GLOBAL ESPORTS,ascent,1,1,22,16,16,1.0,0.727,16.0
+autumn,GLOBAL ESPORTS,ascent,1,1,22,16,18,0.89,0.727,16.0
+UdoTan,GLOBAL ESPORTS,ascent,1,1,22,15,17,0.88,0.682,15.0
+N4RRATE,Karmine Corp,ascent,1,1,20,15,14,1.07,0.75,15.0
+LewN,Karmine Corp,ascent,1,1,20,15,11,1.36,0.75,15.0
+skuba,NRG,ascent,1,1,20,14,12,1.17,0.7,14.0
+brawk,NRG,ascent,1,1,20,14,13,1.08,0.7,14.0
+trexx,Team Liquid,ascent,1,1,17,12,15,0.8,0.706,12.0
+Francis,NONGSHIM REDFORCE,ascent,1,1,14,12,15,0.8,0.857,12.0
+nAts,Team Liquid,ascent,1,1,17,11,14,0.79,0.647,11.0
+keiko,NRG,ascent,1,1,20,11,14,0.79,0.55,11.0
+avez,Karmine Corp,ascent,1,1,20,11,13,0.85,0.55,11.0
+xavi8k,GLOBAL ESPORTS,ascent,1,1,22,10,17,0.59,0.455,10.0
+tkzin,LOUD,ascent,1,1,20,10,14,0.71,0.5,10.0
+DaviH,LOUD,ascent,1,1,20,10,13,0.77,0.5,10.0
+kamo,Team Liquid,ascent,1,1,17,9,16,0.56,0.529,9.0
+GSR,Team Liquid,ascent,1,1,17,9,15,0.6,0.529,9.0
+Kicks,Team Liquid,ascent,1,1,17,9,14,0.64,0.529,9.0
+Ethan,NRG,ascent,1,1,20,9,15,0.6,0.45,9.0
+Darker,LOUD,ascent,1,1,20,9,17,0.53,0.45,9.0
+zhe,JD GAMING,ascent,1,1,14,8,13,0.62,0.571,8.0
+BerLIN,JD GAMING,ascent,1,1,14,8,14,0.57,0.571,8.0
+mada,NRG,ascent,1,1,20,8,14,0.57,0.4,8.0
+dos9,Karmine Corp,ascent,1,1,20,8,9,0.89,0.4,8.0
+Erde,LOUD,ascent,1,1,20,8,16,0.5,0.4,8.0
+Xross,NONGSHIM REDFORCE,ascent,1,1,14,5,13,0.38,0.357,5.0
+crownfisher,JD GAMING,ascent,1,1,14,4,13,0.31,0.286,4.0
+Ivy,NONGSHIM REDFORCE,ascent,1,1,14,4,13,0.31,0.286,4.0
+Dambi,NONGSHIM REDFORCE,ascent,1,1,14,3,15,0.2,0.214,3.0
+Yuicaw,JD GAMING,ascent,1,1,14,2,13,0.15,0.143,2.0
+jkuro,JD GAMING,ascent,1,1,14,2,14,0.14,0.143,2.0
+Rb,NONGSHIM REDFORCE,ascent,1,1,14,2,13,0.15,0.143,2.0
+luk xo,LOUD,haven,3,3,69,66,41,1.61,0.957,22.0
+Erde,LOUD,haven,3,3,69,65,41,1.59,0.942,21.67
+Sayonara,Team Vitality,haven,3,3,73,64,46,1.39,0.877,21.33
+Jamppi,Team Vitality,haven,3,3,73,56,53,1.06,0.767,18.67
+tkzin,LOUD,haven,3,3,69,53,51,1.04,0.768,17.67
+Derke,Team Vitality,haven,3,3,73,49,54,0.91,0.671,16.33
+Dambi,NONGSHIM REDFORCE,haven,2,2,45,43,35,1.23,0.956,21.5
+PROFEK,Team Vitality,haven,3,3,73,43,43,1.0,0.589,14.33
+mada,NRG,haven,3,3,61,41,43,0.95,0.672,13.67
+brawk,NRG,haven,3,3,61,40,37,1.08,0.656,13.33
+keiko,NRG,haven,3,3,61,40,38,1.05,0.656,13.33
+Ivy,NONGSHIM REDFORCE,haven,2,2,45,40,31,1.29,0.889,20.0
+Darker,LOUD,haven,3,3,69,39,44,0.89,0.565,13.0
+Chronicle,Team Vitality,haven,3,3,73,38,59,0.64,0.521,12.67
+DaviH,LOUD,haven,3,3,69,37,38,0.97,0.536,12.33
+Jinggg,Paper Rex,haven,2,2,44,36,33,1.09,0.818,18.0
+Ethan,NRG,haven,3,3,61,35,46,0.76,0.574,11.67
+something,Paper Rex,haven,2,2,44,33,31,1.06,0.75,16.5
+Francis,NONGSHIM REDFORCE,haven,2,2,45,31,32,0.97,0.689,15.5
+f0rsakeN,Paper Rex,haven,2,2,44,30,33,0.91,0.682,15.0
+LewN,Karmine Corp,haven,2,2,41,30,35,0.86,0.732,15.0
+d4v41,Paper Rex,haven,2,2,44,29,29,1.0,0.659,14.5
+avez,Karmine Corp,haven,2,2,41,28,26,1.08,0.683,14.0
+BABYBAY,G2 Esports,haven,1,1,24,25,17,1.47,1.042,25.0
+skuba,NRG,haven,3,3,61,25,47,0.53,0.41,8.33
+N4RRATE,Karmine Corp,haven,2,2,41,25,33,0.76,0.61,12.5
+Rb,NONGSHIM REDFORCE,haven,2,2,45,24,32,0.75,0.533,12.0
+BuZz,T1,haven,1,1,18,23,9,2.56,1.278,23.0
+kamo,Team Liquid,haven,1,1,20,22,13,1.69,1.1,22.0
+Xross,NONGSHIM REDFORCE,haven,2,2,45,22,32,0.69,0.489,11.0
+invy,Paper Rex,haven,2,2,44,21,29,0.72,0.477,10.5
+dos9,Karmine Corp,haven,2,2,41,19,28,0.68,0.463,9.5
+Asuna,100 Thieves,haven,1,1,17,18,10,1.8,1.059,18.0
+leaf,G2 Esports,haven,1,1,24,16,18,0.89,0.667,16.0
+Timotino,100 Thieves,haven,1,1,17,16,8,2.0,0.941,16.0
+nAts,Team Liquid,haven,1,1,20,15,11,1.36,0.75,15.0
+valyn,G2 Esports,haven,1,1,24,15,18,0.83,0.625,15.0
+bang,100 Thieves,haven,1,1,17,15,9,1.67,0.882,15.0
+GSR,Team Liquid,haven,1,1,20,14,12,1.17,0.7,14.0
+SUYGETSU,Karmine Corp,haven,2,2,41,14,33,0.42,0.341,7.0
+Meteor,T1,haven,1,1,18,14,8,1.75,0.778,14.0
+Munchkin,T1,haven,1,1,18,14,12,1.17,0.778,14.0
+JAWGEMO,G2 Esports,haven,1,1,24,13,19,0.68,0.542,13.0
+Cryo,100 Thieves,haven,1,1,17,13,7,1.86,0.765,13.0
+Kicks,Team Liquid,haven,1,1,20,12,11,1.09,0.6,12.0
+trexx,Team Liquid,haven,1,1,20,12,13,0.92,0.6,12.0
+Vora,100 Thieves,haven,1,1,17,12,9,1.33,0.706,12.0
+trent,G2 Esports,haven,1,1,24,11,17,0.65,0.458,11.0
+zhe,JD GAMING,haven,1,1,18,11,13,0.85,0.611,11.0
+crownfisher,JD GAMING,haven,1,1,18,10,12,0.83,0.556,10.0
+jkuro,JD GAMING,haven,1,1,18,9,12,0.75,0.5,9.0
+stax,T1,haven,1,1,18,9,7,1.29,0.5,9.0
+BerLIN,JD GAMING,haven,1,1,18,8,14,0.57,0.444,8.0
+Yuicaw,JD GAMING,haven,1,1,18,6,15,0.4,0.333,6.0
+iZu,T1,haven,1,1,18,6,8,0.75,0.333,6.0
+JAWGEMO,G2 Esports,lotus,4,4,88,80,61,1.31,0.909,20.0
+Meteor,T1,lotus,4,4,92,77,56,1.38,0.837,19.25
+BuZz,T1,lotus,4,4,92,64,64,1.0,0.696,16.0
+Timotino,100 Thieves,lotus,3,3,70,61,51,1.2,0.871,20.33
+stax,T1,lotus,4,4,92,60,57,1.05,0.652,15.0
+d4v41,Paper Rex,lotus,3,3,65,59,41,1.44,0.908,19.67
+BABYBAY,G2 Esports,lotus,4,4,88,58,60,0.97,0.659,14.5
+Munchkin,T1,lotus,4,4,92,58,55,1.05,0.63,14.5
+leaf,G2 Esports,lotus,4,4,88,57,62,0.92,0.648,14.25
+tkzin,LOUD,lotus,3,3,63,57,47,1.21,0.905,19.0
+Derke,Team Vitality,lotus,3,3,66,57,49,1.16,0.864,19.0
+Sayonara,Team Vitality,lotus,3,3,66,57,44,1.3,0.864,19.0
+valyn,G2 Esports,lotus,4,4,88,55,58,0.95,0.625,13.75
+trent,G2 Esports,lotus,4,4,88,55,53,1.04,0.625,13.75
+Jamppi,Team Vitality,lotus,3,3,66,54,40,1.35,0.818,18.0
+Cryo,100 Thieves,lotus,3,3,70,52,48,1.08,0.743,17.33
+iZu,T1,lotus,4,4,92,52,58,0.9,0.565,13.0
+something,Paper Rex,lotus,3,3,65,51,38,1.34,0.785,17.0
+bang,100 Thieves,lotus,3,3,70,49,49,1.0,0.7,16.33
+invy,Paper Rex,lotus,3,3,65,46,48,0.96,0.708,15.33
+Erde,LOUD,lotus,3,3,63,45,43,1.05,0.714,15.0
+mada,NRG,lotus,2,2,42,43,27,1.59,1.024,21.5
+Asuna,100 Thieves,lotus,3,3,70,41,48,0.85,0.586,13.67
+Jinggg,Paper Rex,lotus,3,3,65,40,52,0.77,0.615,13.33
+Darker,LOUD,lotus,3,3,63,40,43,0.93,0.635,13.33
+luk xo,LOUD,lotus,3,3,63,40,41,0.98,0.635,13.33
+PROFEK,Team Vitality,lotus,3,3,66,39,44,0.89,0.591,13.0
+Chronicle,Team Vitality,lotus,3,3,66,38,46,0.83,0.576,12.67
+Vora,100 Thieves,lotus,3,3,70,36,49,0.73,0.514,12.0
+GSR,Team Liquid,lotus,2,2,38,35,25,1.4,0.921,17.5
+brawk,NRG,lotus,2,2,42,33,22,1.5,0.786,16.5
+kamo,Team Liquid,lotus,2,2,38,32,28,1.14,0.842,16.0
+f0rsakeN,Paper Rex,lotus,3,3,65,32,44,0.73,0.492,10.67
+DaviH,LOUD,lotus,3,3,63,30,42,0.71,0.476,10.0
+keiko,NRG,lotus,2,2,42,28,23,1.22,0.667,14.0
+nAts,Team Liquid,lotus,2,2,38,27,23,1.17,0.711,13.5
+skuba,NRG,lotus,2,2,42,25,24,1.04,0.595,12.5
+trexx,Team Liquid,lotus,2,2,38,24,21,1.14,0.632,12.0
+Kicks,Team Liquid,lotus,2,2,38,22,24,0.92,0.579,11.0
+crownfisher,JD GAMING,lotus,1,1,24,22,17,1.29,0.917,22.0
+Splash,TYLOO GAMING,lotus,2,2,34,21,30,0.7,0.618,10.5
+Ethan,NRG,lotus,2,2,42,21,25,0.84,0.5,10.5
+Scales,TYLOO GAMING,lotus,2,2,34,19,25,0.76,0.559,9.5
+jkuro,JD GAMING,lotus,1,1,24,18,17,1.06,0.75,18.0
+SiuFatBB,TYLOO GAMING,lotus,2,2,34,17,24,0.71,0.5,8.5
+ZmjjKK,EDward Gaming,lotus,1,1,21,17,12,1.42,0.81,17.0
+Erv,TYLOO GAMING,lotus,2,2,34,16,28,0.57,0.471,8.0
+slowly,TYLOO GAMING,lotus,2,2,34,16,28,0.57,0.471,8.0
+KROSTALY,FUT Esports,lotus,1,1,23,16,17,0.94,0.696,16.0
+xeus,FUT Esports,lotus,1,1,23,14,17,0.82,0.609,14.0
+sociablEE,FUT Esports,lotus,1,1,23,14,14,1.0,0.609,14.0
+Yuicaw,JD GAMING,lotus,1,1,24,14,14,1.0,0.583,14.0
+Francis,NONGSHIM REDFORCE,lotus,1,1,18,13,15,0.87,0.722,13.0
+CHICHOO,EDward Gaming,lotus,1,1,21,13,14,0.93,0.619,13.0
+s0pp,FUT Esports,lotus,1,1,23,13,16,0.81,0.565,13.0
+yetujey,FUT Esports,lotus,1,1,23,13,17,0.76,0.565,13.0
+zhe,JD GAMING,lotus,1,1,24,12,14,0.86,0.5,12.0
+Xross,NONGSHIM REDFORCE,lotus,1,1,18,11,13,0.85,0.611,11.0
+stew,EDward Gaming,lotus,1,1,21,11,17,0.65,0.524,11.0
+Rb,NONGSHIM REDFORCE,lotus,1,1,18,10,15,0.67,0.556,10.0
+Ivy,NONGSHIM REDFORCE,lotus,1,1,18,10,13,0.77,0.556,10.0
+nobody,EDward Gaming,lotus,1,1,21,9,15,0.6,0.429,9.0
+BerLIN,JD GAMING,lotus,1,1,24,9,19,0.47,0.375,9.0
+Smoggy,EDward Gaming,lotus,1,1,21,8,13,0.62,0.381,8.0
+Dambi,NONGSHIM REDFORCE,lotus,1,1,18,6,15,0.4,0.333,6.0
+Derke,Team Vitality,split,3,3,56,54,37,1.46,0.964,18.0
+trent,G2 Esports,split,3,3,62,50,42,1.19,0.806,16.67
+kamo,Team Liquid,split,2,2,44,50,29,1.72,1.136,25.0
+Erde,LOUD,split,2,2,43,48,21,2.29,1.116,24.0
+BABYBAY,G2 Esports,split,3,3,62,45,45,1.0,0.726,15.0
+valyn,G2 Esports,split,3,3,62,44,46,0.96,0.71,14.67
+luk xo,LOUD,split,2,2,43,44,28,1.57,1.023,22.0
+Sayonara,Team Vitality,split,3,3,56,44,35,1.26,0.786,14.67
+Timotino,100 Thieves,split,2,2,36,40,22,1.82,1.111,20.0
+GSR,Team Liquid,split,2,2,44,40,28,1.43,0.909,20.0
+Chronicle,Team Vitality,split,3,3,56,40,43,0.93,0.714,13.33
+JAWGEMO,G2 Esports,split,3,3,62,38,48,0.79,0.613,12.67
+Jinggg,Paper Rex,split,2,2,44,37,30,1.23,0.841,18.5
+leaf,G2 Esports,split,3,3,62,37,48,0.77,0.597,12.33
+Kicks,Team Liquid,split,2,2,44,35,25,1.4,0.795,17.5
+PROFEK,Team Vitality,split,3,3,56,35,34,1.03,0.625,11.67
+Jamppi,Team Vitality,split,3,3,56,31,40,0.78,0.554,10.33
+Rb,NONGSHIM REDFORCE,split,2,2,44,30,30,1.0,0.682,15.0
+d4v41,Paper Rex,split,2,2,44,30,37,0.81,0.682,15.0
+Francis,NONGSHIM REDFORCE,split,2,2,44,28,33,0.85,0.636,14.0
+Cryo,100 Thieves,split,2,2,36,28,20,1.4,0.778,14.0
+Vora,100 Thieves,split,2,2,36,28,16,1.75,0.778,14.0
+f0rsakeN,Paper Rex,split,2,2,44,27,33,0.82,0.614,13.5
+Darker,LOUD,split,2,2,43,27,26,1.04,0.628,13.5
+Ivy,NONGSHIM REDFORCE,split,2,2,44,25,33,0.76,0.568,12.5
+something,Paper Rex,split,2,2,44,25,27,0.93,0.568,12.5
+Dambi,NONGSHIM REDFORCE,split,2,2,44,24,35,0.69,0.545,12.0
+Xross,NONGSHIM REDFORCE,split,2,2,44,24,31,0.77,0.545,12.0
+Asuna,100 Thieves,split,2,2,36,24,20,1.2,0.667,12.0
+tkzin,LOUD,split,2,2,43,23,33,0.7,0.535,11.5
+bang,100 Thieves,split,2,2,36,22,23,0.96,0.611,11.0
+nAts,Team Liquid,split,2,2,44,22,32,0.69,0.5,11.0
+PatMen,GLOBAL ESPORTS,split,1,1,21,22,15,1.47,1.048,22.0
+keiko,NRG,split,1,1,23,20,14,1.43,0.87,20.0
+invy,Paper Rex,split,2,2,44,20,35,0.57,0.455,10.0
+DaviH,LOUD,split,2,2,43,20,24,0.83,0.465,10.0
+slowly,TYLOO GAMING,split,1,1,21,19,16,1.19,0.905,19.0
+skuba,NRG,split,1,1,23,18,13,1.38,0.783,18.0
+brawk,NRG,split,1,1,23,17,13,1.31,0.739,17.0
+yetujey,FUT Esports,split,1,1,18,17,12,1.42,0.944,17.0
+trexx,Team Liquid,split,2,2,44,17,28,0.61,0.386,8.5
+Ethan,NRG,split,1,1,23,15,13,1.15,0.652,15.0
+Erv,TYLOO GAMING,split,1,1,21,14,15,0.93,0.667,14.0
+autumn,GLOBAL ESPORTS,split,1,1,21,13,18,0.72,0.619,13.0
+mada,NRG,split,1,1,23,12,12,1.0,0.522,12.0
+KROSTALY,FUT Esports,split,1,1,18,12,13,0.92,0.667,12.0
+xeus,FUT Esports,split,1,1,18,11,15,0.73,0.611,11.0
+Splash,TYLOO GAMING,split,1,1,21,11,18,0.61,0.524,11.0
+UdoTan,GLOBAL ESPORTS,split,1,1,21,11,18,0.61,0.524,11.0
+Kr1stal,GLOBAL ESPORTS,split,1,1,21,10,16,0.62,0.476,10.0
+SiuFatBB,TYLOO GAMING,split,1,1,21,9,15,0.6,0.429,9.0
+Scales,TYLOO GAMING,split,1,1,21,8,18,0.44,0.381,8.0
+xavi8k,GLOBAL ESPORTS,split,1,1,21,8,16,0.5,0.381,8.0
+sociablEE,FUT Esports,split,1,1,18,7,15,0.47,0.389,7.0
+s0pp,FUT Esports,split,1,1,18,6,14,0.43,0.333,6.0
+Chronicle,Team Vitality,summit,5,5,124,107,95,1.13,0.863,21.4
+luk xo,LOUD,summit,5,5,111,106,68,1.56,0.955,21.2
+Derke,Team Vitality,summit,5,5,124,95,91,1.04,0.766,19.0
+tkzin,LOUD,summit,5,5,111,94,82,1.15,0.847,18.8
+Jamppi,Team Vitality,summit,5,5,124,90,88,1.02,0.726,18.0
+Sayonara,Team Vitality,summit,5,5,124,83,77,1.08,0.669,16.6
+Erde,LOUD,summit,5,5,111,79,66,1.2,0.712,15.8
+Cryo,100 Thieves,summit,4,4,82,78,47,1.66,0.951,19.5
+PROFEK,Team Vitality,summit,5,5,124,73,87,0.84,0.589,14.6
+DaviH,LOUD,summit,5,5,111,71,64,1.11,0.64,14.2
+bang,100 Thieves,summit,4,4,82,68,49,1.39,0.829,17.0
+Timotino,100 Thieves,summit,4,4,82,67,59,1.14,0.817,16.75
+Darker,LOUD,summit,5,5,111,66,77,0.86,0.595,13.2
+Vora,100 Thieves,summit,4,4,82,55,52,1.06,0.671,13.75
+Asuna,100 Thieves,summit,4,4,82,50,49,1.02,0.61,12.5
+Francis,NONGSHIM REDFORCE,summit,3,3,60,49,47,1.04,0.817,16.33
+Dambi,NONGSHIM REDFORCE,summit,3,3,60,47,51,0.92,0.783,15.67
+iZu,T1,summit,3,3,65,46,45,1.02,0.708,15.33
+Ethan,NRG,summit,3,3,60,46,38,1.21,0.767,15.33
+Meteor,T1,summit,3,3,65,42,53,0.79,0.646,14.0
+keiko,NRG,summit,3,3,60,42,40,1.05,0.7,14.0
+brawk,NRG,summit,3,3,60,41,40,1.02,0.683,13.67
+mada,NRG,summit,3,3,60,41,50,0.82,0.683,13.67
+Munchkin,T1,summit,3,3,65,40,50,0.8,0.615,13.33
+Xross,NONGSHIM REDFORCE,summit,3,3,60,40,37,1.08,0.667,13.33
+UdoTan,GLOBAL ESPORTS,summit,2,2,42,39,38,1.03,0.929,19.5
+Rb,NONGSHIM REDFORCE,summit,3,3,60,39,42,0.93,0.65,13.0
+Ivy,NONGSHIM REDFORCE,summit,3,3,60,39,38,1.03,0.65,13.0
+BuZz,T1,summit,3,3,65,38,57,0.67,0.585,12.67
+xavi8k,GLOBAL ESPORTS,summit,2,2,42,36,27,1.33,0.857,18.0
+skuba,NRG,summit,3,3,60,36,41,0.88,0.6,12.0
+PatMen,GLOBAL ESPORTS,summit,2,2,42,34,32,1.06,0.81,17.0
+Kr1stal,GLOBAL ESPORTS,summit,2,2,42,33,31,1.06,0.786,16.5
+SUYGETSU,Karmine Corp,summit,2,2,42,33,31,1.06,0.786,16.5
+avez,Karmine Corp,summit,2,2,42,30,35,0.86,0.714,15.0
+LewN,Karmine Corp,summit,2,2,42,30,32,0.94,0.714,15.0
+ZmjjKK,EDward Gaming,summit,2,2,36,28,27,1.04,0.778,14.0
+nobody,EDward Gaming,summit,2,2,36,28,30,0.93,0.778,14.0
+N4RRATE,Karmine Corp,summit,2,2,42,27,31,0.87,0.643,13.5
+stax,T1,summit,3,3,65,25,50,0.5,0.385,8.33
+xeus,FUT Esports,summit,1,1,23,23,17,1.35,1.0,23.0
+slowly,TYLOO GAMING,summit,1,1,20,23,13,1.77,1.15,23.0
+Jinggg,Paper Rex,summit,1,1,24,23,16,1.44,0.958,23.0
+Smoggy,EDward Gaming,summit,2,2,36,22,28,0.79,0.611,11.0
+jkuro,JD GAMING,summit,1,1,23,22,17,1.29,0.957,22.0
+Lysoar,Xi Lai Gaming,summit,1,1,24,22,17,1.29,0.917,22.0
+s0pp,FUT Esports,summit,1,1,23,21,17,1.24,0.913,21.0
+dos9,Karmine Corp,summit,2,2,42,21,31,0.68,0.5,10.5
+happywei,Xi Lai Gaming,summit,1,1,24,20,17,1.18,0.833,20.0
+d4v41,Paper Rex,summit,1,1,24,19,15,1.27,0.792,19.0
+yetujey,FUT Esports,summit,1,1,23,18,13,1.38,0.783,18.0
+Rarga,Xi Lai Gaming,summit,1,1,24,18,18,1.0,0.75,18.0
+f0rsakeN,Paper Rex,summit,1,1,24,18,18,1.0,0.75,18.0
+BerLIN,JD GAMING,summit,1,1,23,17,16,1.06,0.739,17.0
+KROSTALY,FUT Esports,summit,1,1,23,17,14,1.21,0.739,17.0
+autumn,GLOBAL ESPORTS,summit,2,2,42,16,29,0.55,0.381,8.0
+stew,EDward Gaming,summit,2,2,36,16,33,0.48,0.444,8.0
+something,Paper Rex,summit,1,1,24,16,19,0.84,0.667,16.0
+CHICHOO,EDward Gaming,summit,2,2,36,15,27,0.56,0.417,7.5
+Splash,TYLOO GAMING,summit,1,1,20,15,14,1.07,0.75,15.0
+GSR,Team Liquid,summit,1,1,20,14,16,0.88,0.7,14.0
+Kicks,Team Liquid,summit,1,1,20,14,14,1.0,0.7,14.0
+valyn,G2 Esports,summit,1,1,20,14,14,1.0,0.7,14.0
+trent,G2 Esports,summit,1,1,20,14,12,1.17,0.7,14.0
+Yuicaw,JD GAMING,summit,1,1,23,13,20,0.65,0.565,13.0
+WsLeo,Xi Lai Gaming,summit,1,1,24,13,14,0.93,0.542,13.0
+invy,Paper Rex,summit,1,1,24,13,18,0.72,0.542,13.0
+leaf,G2 Esports,summit,1,1,20,13,17,0.76,0.65,13.0
+BABYBAY,G2 Esports,summit,1,1,20,13,14,0.93,0.65,13.0
+zhe,JD GAMING,summit,1,1,23,12,18,0.67,0.522,12.0
+crownfisher,JD GAMING,summit,1,1,23,12,17,0.71,0.522,12.0
+trexx,Team Liquid,summit,1,1,20,12,13,0.92,0.6,12.0
+SiuFatBB,TYLOO GAMING,summit,1,1,20,11,8,1.38,0.55,11.0
+Erv,TYLOO GAMING,summit,1,1,20,11,12,0.92,0.55,11.0
+kamo,Team Liquid,summit,1,1,20,10,14,0.71,0.5,10.0
+nAts,Team Liquid,summit,1,1,20,10,13,0.77,0.5,10.0
+Scales,TYLOO GAMING,summit,1,1,20,10,13,0.77,0.5,10.0
+JAWGEMO,G2 Esports,summit,1,1,20,10,18,0.56,0.5,10.0
+sociablEE,FUT Esports,summit,1,1,23,9,15,0.6,0.391,9.0
+NoMan,Xi Lai Gaming,summit,1,1,24,8,23,0.35,0.333,8.0
+tkzin,LOUD,sunset,4,4,91,88,70,1.26,0.967,22.0
+luk xo,LOUD,sunset,4,4,91,78,57,1.37,0.857,19.5
+Erde,LOUD,sunset,4,4,91,65,53,1.23,0.714,16.25
+Darker,LOUD,sunset,4,4,91,60,65,0.92,0.659,15.0
+DaviH,LOUD,sunset,4,4,91,54,54,1.0,0.593,13.5
+Francis,NONGSHIM REDFORCE,sunset,3,3,68,53,46,1.15,0.779,17.67
+Rb,NONGSHIM REDFORCE,sunset,3,3,68,51,42,1.21,0.75,17.0
+Xross,NONGSHIM REDFORCE,sunset,3,3,68,50,45,1.11,0.735,16.67
+keiko,NRG,sunset,2,2,49,44,28,1.57,0.898,22.0
+Ivy,NONGSHIM REDFORCE,sunset,3,3,68,41,46,0.89,0.603,13.67
+Asuna,100 Thieves,sunset,2,2,48,37,34,1.09,0.771,18.5
+N4RRATE,Karmine Corp,sunset,2,2,38,36,24,1.5,0.947,18.0
+Dambi,NONGSHIM REDFORCE,sunset,3,3,68,36,52,0.69,0.529,12.0
+PatMen,GLOBAL ESPORTS,sunset,2,2,41,36,30,1.2,0.878,18.0
+mada,NRG,sunset,2,2,49,35,38,0.92,0.714,17.5
+Cryo,100 Thieves,sunset,2,2,48,33,30,1.1,0.688,16.5
+autumn,GLOBAL ESPORTS,sunset,2,2,41,32,30,1.07,0.78,16.0
+Timotino,100 Thieves,sunset,2,2,48,32,36,0.89,0.667,16.0
+brawk,NRG,sunset,2,2,49,32,37,0.86,0.653,16.0
+skuba,NRG,sunset,2,2,49,31,31,1.0,0.633,15.5
+SUYGETSU,Karmine Corp,sunset,2,2,38,30,17,1.76,0.789,15.0
+avez,Karmine Corp,sunset,2,2,38,30,24,1.25,0.789,15.0
+LewN,Karmine Corp,sunset,2,2,38,30,25,1.2,0.789,15.0
+Rarga,Xi Lai Gaming,sunset,2,2,40,30,33,0.91,0.75,15.0
+xavi8k,GLOBAL ESPORTS,sunset,2,2,41,30,25,1.2,0.732,15.0
+UdoTan,GLOBAL ESPORTS,sunset,2,2,41,30,32,0.94,0.732,15.0
+WsLeo,Xi Lai Gaming,sunset,2,2,40,29,31,0.94,0.725,14.5
+Kr1stal,GLOBAL ESPORTS,sunset,2,2,41,28,23,1.22,0.683,14.0
+Vora,100 Thieves,sunset,2,2,48,28,30,0.93,0.583,14.0
+iZu,T1,sunset,1,1,23,26,13,2.0,1.13,26.0
+bang,100 Thieves,sunset,2,2,48,26,30,0.87,0.542,13.0
+dos9,Karmine Corp,sunset,2,2,38,25,23,1.09,0.658,12.5
+NoMan,Xi Lai Gaming,sunset,2,2,40,24,34,0.71,0.6,12.0
+trent,G2 Esports,sunset,1,1,16,22,6,3.67,1.375,22.0
+happywei,Xi Lai Gaming,sunset,2,2,40,22,27,0.81,0.55,11.0
+yetujey,FUT Esports,sunset,1,1,23,22,17,1.29,0.957,22.0
+Ethan,NRG,sunset,2,2,49,22,34,0.65,0.449,11.0
+Jinggg,Paper Rex,sunset,1,1,28,21,22,0.95,0.75,21.0
+invy,Paper Rex,sunset,1,1,28,21,21,1.0,0.75,21.0
+s0pp,FUT Esports,sunset,1,1,23,20,18,1.11,0.87,20.0
+f0rsakeN,Paper Rex,sunset,1,1,28,20,21,0.95,0.714,20.0
+JAWGEMO,G2 Esports,sunset,1,1,16,19,10,1.9,1.188,19.0
+Lysoar,Xi Lai Gaming,sunset,2,2,40,19,32,0.59,0.475,9.5
+something,Paper Rex,sunset,1,1,28,19,20,0.95,0.679,19.0
+Meteor,T1,sunset,1,1,23,18,18,1.0,0.783,18.0
+Smoggy,EDward Gaming,sunset,1,1,19,16,15,1.07,0.842,16.0
+valyn,G2 Esports,sunset,1,1,16,15,10,1.5,0.938,15.0
+BuZz,T1,sunset,1,1,23,15,18,0.83,0.652,15.0
+xeus,FUT Esports,sunset,1,1,23,14,15,0.93,0.609,14.0
+d4v41,Paper Rex,sunset,1,1,28,14,18,0.78,0.5,14.0
+Derke,Team Vitality,sunset,1,1,18,14,12,1.17,0.778,14.0
+ZmjjKK,EDward Gaming,sunset,1,1,19,13,18,0.72,0.684,13.0
+Munchkin,T1,sunset,1,1,23,13,16,0.81,0.565,13.0
+sociablEE,FUT Esports,sunset,1,1,23,13,16,0.81,0.565,13.0
+Scales,TYLOO GAMING,sunset,1,1,16,11,14,0.79,0.688,11.0
+Splash,TYLOO GAMING,sunset,1,1,16,11,17,0.65,0.688,11.0
+leaf,G2 Esports,sunset,1,1,16,11,10,1.1,0.688,11.0
+KROSTALY,FUT Esports,sunset,1,1,23,11,15,0.73,0.478,11.0
+Sayonara,Team Vitality,sunset,1,1,18,11,16,0.69,0.611,11.0
+slowly,TYLOO GAMING,sunset,1,1,16,10,16,0.62,0.625,10.0
+PROFEK,Team Vitality,sunset,1,1,18,10,14,0.71,0.556,10.0
+stew,EDward Gaming,sunset,1,1,19,9,16,0.56,0.474,9.0
+stax,T1,sunset,1,1,23,9,15,0.6,0.391,9.0
+Chronicle,Team Vitality,sunset,1,1,18,9,16,0.56,0.5,9.0
+BABYBAY,G2 Esports,sunset,1,1,16,8,7,1.14,0.5,8.0
+nobody,EDward Gaming,sunset,1,1,19,8,16,0.5,0.421,8.0
+Erv,TYLOO GAMING,sunset,1,1,16,7,13,0.54,0.438,7.0
+CHICHOO,EDward Gaming,sunset,1,1,19,6,15,0.4,0.316,6.0
+Jamppi,Team Vitality,sunset,1,1,18,6,16,0.38,0.333,6.0
+SiuFatBB,TYLOO GAMING,sunset,1,1,16,4,15,0.27,0.25,4.0
